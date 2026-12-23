@@ -1,0 +1,8 @@
+# Screener Volume Change: which copies of the extension may run.
+#
+# One copy per line: its code, then "on" or "off", then a label.
+# A copy whose code isn't listed here, or is "off", adds nothing to Screener.
+# Changes reach the extension within about 5 minutes.
+# This file is public: use labels like "Laptop 2", not people's names.
+
+XGPK-F3YC  on   Main laptop
